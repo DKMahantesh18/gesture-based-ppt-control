@@ -1,2 +1,1 @@
-# gesture-based-ppt-control
-gesture based ppt control Description
+# Gesture_based_ppt_controller
